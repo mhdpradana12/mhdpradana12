@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Pradana — Portofolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #0B0F14;
+    --bg-soft: #10151C;
+    --ink: #E7EDF3;
+    --ink-dim: #8A97A6;
+    --line: #1E2833;
+    --accent-a: #35D0C0; /* teal - jaringan/terminal */
+    --accent-b: #7C5CFF; /* ungu - aksen gradient */
+    --accent-c: #FF7A59; /* oranye hangat - highlight kecil */
+  }
+  html{scroll-behavior:smooth;}
+  body{
+    background:
+      radial-gradient(1200px 600px at 85% -10%, rgba(124,92,255,0.14), transparent 60%),
+      radial-gradient(900px 500px at -10% 20%, rgba(53,208,192,0.10), transparent 55%),
+      var(--bg);
+    color:var(--ink);
+    font-family:'Space Grotesk',sans-serif;
+  }
+  .mono{font-family:'JetBrains Mono',monospace;}
+  .grad-text{
+    background:linear-gradient(90deg,var(--accent-a),var(--accent-b));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .card{
+    background:var(--bg-soft);
+    border:1px solid var(--line);
+  }
+  .card:hover{border-color:rgba(53,208,192,0.35);}
+  .prompt::before{
+    content:"$ ";
+    color:var(--accent-a);
+  }
+  ::selection{background:var(--accent-b);color:white;}
+  .fade-up{opacity:0;transform:translateY(14px);animation:fadeUp .7s ease forwards;}
+  @keyframes fadeUp{to{opacity:1;transform:translateY(0);}}
+  @media (prefers-reduced-motion: reduce){.fade-up{animation:none;opacity:1;transform:none;}}
+</style>
+</head>
+<body class="antialiased">
+
+<!-- NAV -->
+<nav class="fixed top-0 w-full z-50 backdrop-blur-md bg-[#0B0F14]/70 border-b border-[var(--line)]">
+  <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+    <span class="mono text-sm text-[var(--accent-a)]">pradana@portfolio<span class="text-[var(--ink-dim)]">:~$</span></span>
+    <div class="hidden sm:flex gap-6 text-sm text-[var(--ink-dim)]">
+      <a href="#tentang" class="hover:text-[var(--ink)] transition">Tentang</a>
+      <a href="#pengalaman" class="hover:text-[var(--ink)] transition">Pengalaman</a>
+      <a href="#proyek" class="hover:text-[var(--ink)] transition">Proyek</a>
+      <a href="#skill" class="hover:text-[var(--ink)] transition">Skill</a>
+      <a href="#kontak" class="hover:text-[var(--ink)] transition">Kontak</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="max-w-5xl mx-auto px-6 pt-40 pb-24 flex flex-col items-center text-center">
+  <div class="fade-up w-32 h-32 sm:w-36 sm:h-36 rounded-full p-[3px] mb-6" style="background:linear-gradient(135deg,var(--accent-a),var(--accent-b));">
+    <img src="foto-profil.jpg" alt="Foto profil Muhammad Pradana" class="w-full h-full rounded-full object-cover border-2 border-[#0B0F14]">
+  </div>
+  <p class="mono text-sm text-[var(--accent-a)] fade-up">// siap kerja</p>
+  <h1 class="fade-up text-4xl sm:text-6xl font-bold mt-3 leading-[1.1]" style="animation-delay:.05s">
+    Muhammad <span class="grad-text">Pradana</span>
+  </h1>
+  <p class="fade-up text-lg sm:text-xl text-[var(--ink-dim)] mt-5 max-w-2xl leading-relaxed" style="animation-delay:.12s">
+    Lulusan D3 Teknik Komputer, Politeknik Negeri Sriwijaya. Siap berkontribusi di bidang
+    <span class="text-[var(--ink)]">IT Support</span>, <span class="text-[var(--ink)]">Administrasi</span>, atau
+    <span class="text-[var(--ink)]">Data Entry</span> — dengan dasar jaringan komputer, database, dan pengalaman kerja lapangan yang nyata.
+  </p>
+  <div class="fade-up flex flex-wrap justify-center gap-3 mt-8" style="animation-delay:.2s">
+    <a href="#proyek" class="px-5 py-2.5 rounded-lg text-sm font-medium text-[#0B0F14]" style="background:linear-gradient(90deg,var(--accent-a),var(--accent-b));">Lihat Proyek</a>
+    <a href="#kontak" class="px-5 py-2.5 rounded-lg text-sm font-medium border border-[var(--line)] hover:border-[var(--accent-a)] transition">Hubungi Saya</a>
+  </div>
+</header>
+
+<!-- TENTANG -->
+<section id="tentang" class="max-w-5xl mx-auto px-6 py-16 border-t border-[var(--line)]">
+  <p class="mono text-xs text-[var(--accent-a)] mb-2">01 — profil</p>
+  <h2 class="text-2xl sm:text-3xl font-semibold mb-6">Tentang Saya</h2>
+  <p class="text-[var(--ink-dim)] leading-relaxed max-w-3xl">
+    Saya lulusan D3 Teknik Komputer dari Politeknik Negeri Sriwijaya, Palembang, dengan dasar di jaringan komputer,
+    basis data, administrasi Linux, dan pemrograman PHP Native. Selama masa studi hingga saat ini, saya juga terlibat
+    langsung dalam operasional usaha keluarga di bidang bengkel — menangani pencatatan transaksi, manajemen stok,
+    dan pelayanan pelanggan sehari-hari. Saat ini saya sedang fokus mencari peluang kerja formal di bidang IT
+    Support, administrasi, atau data entry, sembari terus mengasah kemampuan teknis dan komunikasi.
+  </p>
+</section>
+
+<!-- PENGALAMAN -->
+<section id="pengalaman" class="max-w-5xl mx-auto px-6 py-16 border-t border-[var(--line)]">
+  <p class="mono text-xs text-[var(--accent-a)] mb-2">02 — riwayat</p>
+  <h2 class="text-2xl sm:text-3xl font-semibold mb-8">Pengalaman</h2>
+
+  <div class="space-y-6">
+    <!-- Formal -->
+    <div class="card rounded-xl p-6">
+      <div class="flex flex-wrap justify-between items-start gap-2 mb-2">
+        <h3 class="font-semibold text-lg">Staff Administrasi (Magang)</h3>
+        <span class="mono text-xs px-2 py-1 rounded" style="background:rgba(53,208,192,0.12);color:var(--accent-a);">Formal</span>
+      </div>
+      <p class="text-sm text-[var(--ink-dim)] mb-3">Badan Pengelola Pajak Daerah (Bapenda) Kota Palembang · Agustus–Oktober 2022</p>
+      <ul class="text-[var(--ink-dim)] text-sm space-y-1.5 list-disc list-inside">
+        <li>Menangani administrasi harian dan pelayanan kepada Wajib Pajak</li>
+        <li>Melakukan korespondensi dan entri data</li>
+      </ul>
+    </div>
+
+    <!-- Informal -->
+    <div class="card rounded-xl p-6">
+      <div class="flex flex-wrap justify-between items-start gap-2 mb-2">
+        <h3 class="font-semibold text-lg">Operasional Bengkel (Keluarga)</h3>
+        <span class="mono text-xs px-2 py-1 rounded" style="background:rgba(124,92,255,0.12);color:var(--accent-b);">Informal</span>
+      </div>
+      <p class="text-sm text-[var(--ink-dim)] mb-3">Pradana Knalpot, Palembang · 2023–sekarang</p>
+      <ul class="text-[var(--ink-dim)] text-sm space-y-1.5 list-disc list-inside">
+        <li>Pencatatan transaksi harian dan manajemen stok/persediaan sparepart</li>
+        <li>Pelayanan pelanggan langsung maupun melalui WhatsApp</li>
+        <li>Koordinasi teknis penyiapan barang untuk kebutuhan operasional</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROYEK -->
+<section id="proyek" class="max-w-5xl mx-auto px-6 py-16 border-t border-[var(--line)]">
+  <p class="mono text-xs text-[var(--accent-a)] mb-2">03 — karya</p>
+  <h2 class="text-2xl sm:text-3xl font-semibold mb-8">Proyek</h2>
+
+  <div class="grid sm:grid-cols-2 gap-5">
+    <a href="https://github.com/mhdpradana12/Sistem-Monitoring-dan-Otomatisasi-Kualitas-Air-Berbasis-IoT" target="_blank" class="card rounded-xl p-6 flex flex-col hover:scale-[1.01] transition sm:col-span-2">
+      <span class="mono text-xs text-[var(--accent-c)] mb-2">Laporan Akhir (Tugas Akhir D3)</span>
+      <h3 class="font-semibold text-lg mb-2">Sistem Monitoring &amp; Otomatisasi Kualitas Air Berbasis IoT</h3>
+      <p class="text-sm text-[var(--ink-dim)] mb-4">Sistem pemantauan dan otomatisasi kualitas air untuk ternak ikan lele, dibangun sebagai proyek Laporan Akhir D3. Menggabungkan hardware (sensor) dan software untuk pengambilan keputusan otomatis.</p>
+      <span class="mono text-xs text-[var(--ink-dim)] mt-auto">C++ · IoT</span>
+    </a>
+
+    <a href="https://github.com/mhdpradana12/Sistem_Informasi_Akademik" target="_blank" class="card rounded-xl p-6 flex flex-col hover:scale-[1.01] transition">
+      <h3 class="font-semibold text-lg mb-2">Sistem Informasi Akademik</h3>
+      <p class="text-sm text-[var(--ink-dim)] mb-4">Aplikasi sistem informasi akademik dibangun dengan PHP Native, mencakup pengelolaan data akademik dasar.</p>
+      <span class="mono text-xs text-[var(--ink-dim)] mt-auto">PHP · MySQL</span>
+    </a>
+
+    <a href="https://github.com/mhdpradana12/Aplikasi_Absensi_dan_Kegiatan_Harian_Mahasiswa_Magang" target="_blank" class="card rounded-xl p-6 flex flex-col hover:scale-[1.01] transition">
+      <h3 class="font-semibold text-lg mb-2">Aplikasi Absensi Mahasiswa Magang</h3>
+      <p class="text-sm text-[var(--ink-dim)] mb-4">Aplikasi absensi dan pencatatan kegiatan harian untuk mahasiswa magang, dibangun dengan PHP Native.</p>
+      <span class="mono text-xs text-[var(--ink-dim)] mt-auto">PHP · MySQL</span>
+    </a>
+  </div>
+
+  <a href="https://github.com/mhdpradana12" target="_blank" class="inline-block mt-6 text-sm mono text-[var(--accent-a)] hover:underline">→ lihat semua repo di GitHub</a>
+</section>
+
+<!-- SKILL -->
+<section id="skill" class="max-w-5xl mx-auto px-6 py-16 border-t border-[var(--line)]">
+  <p class="mono text-xs text-[var(--accent-a)] mb-2">04 — kemampuan</p>
+  <h2 class="text-2xl sm:text-3xl font-semibold mb-8">Skill</h2>
+
+  <div class="grid sm:grid-cols-3 gap-6">
+    <div>
+      <h4 class="mono text-sm text-[var(--accent-a)] mb-3">Teknis</h4>
+      <ul class="text-[var(--ink-dim)] text-sm space-y-2">
+        <li>Jaringan Komputer</li>
+        <li>Administrasi Linux</li>
+        <li>Basis Data (Database)</li>
+        <li>PHP Native</li>
+        <li>Perakitan &amp; Perawatan PC</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="mono text-sm text-[var(--accent-b)] mb-3">Administratif</h4>
+      <ul class="text-[var(--ink-dim)] text-sm space-y-2">
+        <li>Pencatatan transaksi</li>
+        <li>Manajemen stok/persediaan</li>
+        <li>Pelayanan pelanggan</li>
+        <li>Entri data</li>
+        <li>Korespondensi</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="mono text-sm text-[var(--accent-c)] mb-3">Penunjang</h4>
+      <ul class="text-[var(--ink-dim)] text-sm space-y-2">
+        <li>Sertifikat Prakerja</li>
+        <li>Kemampuan beradaptasi di lingkungan kerja lapangan</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PENDIDIKAN -->
+<section class="max-w-5xl mx-auto px-6 py-16 border-t border-[var(--line)]">
+  <p class="mono text-xs text-[var(--accent-a)] mb-2">05 — pendidikan</p>
+  <h2 class="text-2xl sm:text-3xl font-semibold mb-8">Pendidikan</h2>
+  <div class="space-y-5">
+    <div class="flex flex-wrap justify-between gap-2">
+      <div>
+        <h3 class="font-semibold">D3 Teknik Komputer</h3>
+        <p class="text-sm text-[var(--ink-dim)]">Politeknik Negeri Sriwijaya, Palembang</p>
+      </div>
+      <span class="mono text-sm text-[var(--ink-dim)]">2020 — 2023 · IPK 3.45</span>
+    </div>
+    <div class="flex flex-wrap justify-between gap-2">
+      <div>
+        <h3 class="font-semibold">SMK Negeri 4 Palembang</h3>
+        <p class="text-sm text-[var(--ink-dim)]">Teknik Komputer &amp; Jaringan</p>
+      </div>
+      <span class="mono text-sm text-[var(--ink-dim)]">2017 — 2020</span>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" class="max-w-5xl mx-auto px-6 py-20 border-t border-[var(--line)]">
+  <p class="mono text-xs text-[var(--accent-a)] mb-2">06 — kontak</p>
+  <h2 class="text-2xl sm:text-3xl font-semibold mb-6">Mari Terhubung</h2>
+  <p class="text-[var(--ink-dim)] mb-8 max-w-xl">Terbuka untuk peluang kerja entry-level di bidang IT Support, administrasi, atau data entry. Silakan hubungi saya melalui:</p>
+  <div class="flex flex-col gap-3 mono text-sm">
+    <a href="mailto:mhdpradana21@gmail.com" class="prompt hover:text-[var(--accent-a)] transition">mhdpradana21@gmail.com</a>
+    <a href="https://wa.me/6289662380814" target="_blank" class="prompt hover:text-[var(--accent-a)] transition">+62 896-6238-0814 (WhatsApp)</a>
+    <a href="https://github.com/mhdpradana12" target="_blank" class="prompt hover:text-[var(--accent-a)] transition">github.com/mhdpradana12</a>
+  </div>
+</section>
+
+<footer class="border-t border-[var(--line)] py-8 text-center text-xs text-[var(--ink-dim)] mono">
+  © 2026 Muhammad Pradana — dibuat dengan Tailwind CSS
+</footer>
+
+</body>
+</html>
